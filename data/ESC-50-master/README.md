@@ -1,4 +1,4 @@
-## ESC-50: Dataset for Environmental Sound Classification
+## ESC-50: Dataset for Environmental Sound Classificatio
 
 > ###### [Overview](#esc-50-dataset-for-environmental-sound-classification) | [Download](#download) | [Results](#results) | [Repository content](#repository-content) | [License](#license) | [Citing](#citing) | [Caveats](#caveats) | [Changelog](#changelog)
 >
@@ -8,7 +8,8 @@
 
 <img src="esc50.gif" alt="ESC-50 clip preview" title="ESC-50 clip preview" align="right" />
 
-The **ESC-50 dataset** is a labeled collection of 2000 environmental audio recordings suitable for benchmarking methods of environmental sound classification.
+The **ESC-50 dataset** is a labeled collection of 2000 environmental audio
+ recordings suitable for benchmarking methods of environmental sound classification.
 
 The dataset consists of 5-second-long recordings organized into 50 semantical classes (with 40 examples per class) loosely arranged into 5 major categories:
 
